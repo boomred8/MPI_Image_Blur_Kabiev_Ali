@@ -1,0 +1,31 @@
+$ g++ -O3 -std=c++17 -Wall -Wextra -pedantic -Ienvironment blur_mpi.cpp /usr/lib/x86_64-linux-gnu/libmpi.so.40 -o blur_mpi
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 1 ./blur_mpi original.ppm blur_008_p1.ppm 0.08
+P=1 size=384x256 cutoff=0.080000 time_s=0.578275 max_imag=2.820263e-11 output=blur_008_p1.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 2 ./blur_mpi original.ppm blur_008_p2.ppm 0.08
+P=2 size=384x256 cutoff=0.080000 time_s=0.440278 max_imag=2.820263e-11 output=blur_008_p2.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 4 ./blur_mpi original.ppm blur_008_p4.ppm 0.08
+P=4 size=384x256 cutoff=0.080000 time_s=0.262803 max_imag=2.820263e-11 output=blur_008_p4.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 1 ./blur_mpi original.ppm blur_008_p1.ppm 0.08
+P=1 size=384x256 cutoff=0.080000 time_s=0.586311 max_imag=2.820263e-11 output=blur_008_p1.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 2 ./blur_mpi original.ppm blur_008_p2.ppm 0.08
+P=2 size=384x256 cutoff=0.080000 time_s=0.342666 max_imag=2.820263e-11 output=blur_008_p2.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 4 ./blur_mpi original.ppm blur_008_p4.ppm 0.08
+P=4 size=384x256 cutoff=0.080000 time_s=0.271512 max_imag=2.820263e-11 output=blur_008_p4.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 1 ./blur_mpi original.ppm blur_008_p1.ppm 0.08
+P=1 size=384x256 cutoff=0.080000 time_s=0.555292 max_imag=2.820263e-11 output=blur_008_p1.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 2 ./blur_mpi original.ppm blur_008_p2.ppm 0.08
+P=2 size=384x256 cutoff=0.080000 time_s=0.393928 max_imag=2.820263e-11 output=blur_008_p2.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 4 ./blur_mpi original.ppm blur_008_p4.ppm 0.08
+P=4 size=384x256 cutoff=0.080000 time_s=0.264643 max_imag=2.820263e-11 output=blur_008_p4.ppm
+
+$ mpirun --allow-run-as-root --oversubscribe --mca pml ob1 --mca btl self,sm --bind-to none -np 4 ./blur_mpi original.ppm blur_020.ppm 0.20
+P=4 size=384x256 cutoff=0.200000 time_s=0.263700 max_imag=3.187021e-11 output=blur_020.ppm

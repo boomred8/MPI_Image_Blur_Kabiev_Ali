@@ -1,0 +1,33 @@
+# Сборка
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# Скомпилированные файлы
+*.o
+*.obj
+*.exe
+*.out
+blur_mpi
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Системный мусор
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Временные результаты запусков (примеры в results/ остаются)
+results/my_blur.ppm
+results/benchmark.log

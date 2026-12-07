@@ -1,0 +1,14 @@
+{
+  "numpy_reference_max_difference": 0,
+  "p1_vs_p2_max_difference": 0,
+  "p1_vs_p4_max_difference": 0,
+  "identity_max_difference": 0,
+  "dc_max_difference": 0,
+  "dimensions": [
+    256,
+    384,
+    3
+  ],
+  "channel_mae_cut_008": 25.443925645616318,
+  "channel_mae_cut_020": 17.310136583116318
+}

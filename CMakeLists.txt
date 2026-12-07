@@ -1,0 +1,13 @@
+cmake_minimum_required(VERSION 3.16)
+project(MPIImageBlur VERSION 1.0 LANGUAGES CXX)
+find_package(MPI REQUIRED COMPONENTS CXX)
+add_library(blur_core
+    src/ppm.cpp src/decomposition.cpp src/dft.cpp src/filter.cpp src/application.cpp)
+target_include_directories(blur_core PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/include)
+target_link_libraries(blur_core PUBLIC MPI::MPI_CXX)
+target_compile_features(blur_core PUBLIC cxx_std_17)
+if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+    target_compile_options(blur_core PRIVATE -Wall -Wextra -pedantic)
+endif()
+add_executable(blur_mpi src/main.cpp)
+target_link_libraries(blur_mpi PRIVATE blur_core)
